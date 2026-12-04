@@ -1,0 +1,31 @@
+/* Demo7: the right-hand assistant is desktop furniture, behind app windows. */
+#demo7-assistant-root{position:absolute;z-index:3;right:28px;bottom:124px;width:min(330px,calc(100vw - 42px));max-height:calc(100dvh - 170px);overflow:auto;scrollbar-width:thin}
+#desktop[data-demo7-mode="normal"] #demo7-assistant-root{display:none}
+#desktop[data-demo7-mode="ai"] .desktop-shortcuts{right:unset;left:28px}
+#desktop[data-demo7-mode="ai"] .desktop-signature{max-width:min(650px,calc(100vw - 408px))}
+#desktop .launcher{max-height:calc(100dvh - 144px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.demo7-bookmarks{margin:0 0 15px;color:#223d65}
+.demo7-bookmarks-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:9px}
+.demo7-bookmarks-header h2{font-size:13px;font-weight:700;letter-spacing:0}
+.demo7-bookmarks-header>button{font-size:11px;color:#215baa;padding:4px 5px;border-radius:5px}
+.demo7-bookmarks-header>button:hover{background:#dfedff}
+.demo7-menu-card{border:1px solid #d4e3f7;background:#edf5ff;border-radius:13px;padding:11px;display:grid;gap:10px}
+.demo7-menu-card-info{display:flex;align-items:center;gap:9px;min-width:0}
+.demo7-menu-card-info strong,.demo7-menu-card-info small{display:block}
+.demo7-menu-card-info strong{font-size:13px;color:#19395f}
+.demo7-menu-card-info small{margin-top:2px;font-size:10px;color:#4b6588}
+.demo7-thin-badge{margin-left:auto;white-space:nowrap;padding:4px 7px;border-radius:6px;background:#dceaff;color:#285693;font-size:9px;font-weight:650}
+.demo7-menu-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.demo7-menu-actions button{border:1px solid #d6e4fa;padding:7px 10px;border-radius:8px;background:#fff;color:#26558e;font-size:11px;font-weight:700}
+.demo7-menu-actions button:last-child{background:#306bda;border-color:#306bda;color:white}
+.demo7-menu-actions button:hover{box-shadow:0 3px 9px #2c568f2b}
+@media(max-width:760px){
+ #demo7-assistant-root{right:14px;bottom:108px;width:min(326px,calc(100vw - 28px));max-height:min(270px,calc(100dvh - 168px))}
+ #desktop[data-demo7-mode="ai"] .desktop-shortcuts{display:none}
+ #desktop[data-demo7-mode="ai"] .desktop-signature{display:none}
+ #desktop .launcher{max-height:calc(100dvh - 128px)}
+}
+@media(max-height:720px) and (min-width:761px){
+ #demo7-assistant-root{bottom:108px;max-height:min(240px,calc(100dvh - 158px));width:310px}
+}
+@media(prefers-reduced-motion:reduce){#demo7-assistant-root *, .demo7-bookmarks *{transition:none!important}}

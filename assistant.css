@@ -1,0 +1,67 @@
+/* Snow / glass treatment scoped to the Demo8 assistant. */
+#demo7-assistant-root {
+ --ink:#162847;--sub:#405b78;--blue:#214fd0;--light:#eff7ff;--width:330px;
+ position:absolute;right:28px;bottom:124px;width:min(var(--width),calc(100vw - 42px));max-height:none;overflow:visible;
+ font:13px/1.5 "HarmonyOS Sans SC",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);
+}
+#demo7-assistant-root.d8-collapsed{right:0;bottom:31%;width:auto}
+#demo7-assistant-root [hidden]{display:none!important}
+#demo7-assistant-root button{font:inherit;cursor:pointer}
+#demo7-assistant-root button:focus-visible,#demo7-assistant-root textarea:focus-visible{outline:2px solid #234df1;outline-offset:2px}
+#demo7-assistant-root button[disabled]{cursor:default;opacity:.7}
+#demo7-assistant-root .d8-glass{color:var(--ink);background:linear-gradient(138deg,#ffffffe2,#d6eaffce 75%);border:1px solid #ffffffd9;box-shadow:0 15px 34px #0c24465c,inset 0 1px 0 #ffffffd9,inset 0 -1px 1px #5978a61d;backdrop-filter:blur(24px) saturate(1.28);-webkit-backdrop-filter:blur(24px) saturate(1.28)}
+.d7a-card{border-radius:28px;padding:15px 17px 17px;min-height:185px}
+.d8-card-header,.d8-bar{display:flex;align-items:center;gap:9px}
+.d8-card-header h2{font-size:13px;font-weight:740;margin:0;flex:1}
+.d8-mark{display:grid;place-items:center;background:linear-gradient(135deg,#4584ef,#244cca);color:white;width:27px;height:27px;border-radius:50%;flex:0 0 auto;box-shadow:0 3px 10px #255dc14d}
+.d8-sample{font-size:11px;color:var(--sub)}
+#demo7-assistant-root .d8-icon-btn{display:grid;place-items:center;border:1px solid #fff9;width:30px;height:30px;padding:0;background:#ffffff80;color:#345275;border-radius:10px}
+#demo7-assistant-root .d8-icon-btn:hover{background:white}
+.d8-note{margin:16px 0 10px}
+.d8-now{color:#963f22;font-weight:720;font-size:11px;display:flex;align-items:center;gap:7px;margin:0 0 4px}
+.d8-now i,.d8-capsule i{background:#b9542c;width:6px;height:6px;border-radius:50%;display:inline-block}
+.d8-keyline{font-weight:780;font-size:clamp(16px,1.55vw,21px);line-height:1.27;letter-spacing:-.015em;margin:0}
+.d8-support{font-size:12px;color:var(--sub);margin:4px 0 0}
+.d8-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:12px}
+#demo7-assistant-root .d8-btn{display:inline-flex;align-items:center;min-height:35px;padding:6px 13px;border-radius:11px;border:1px solid #fff;background:#ffffffba;color:#1c4eb5;font-size:12px;font-weight:710}
+#demo7-assistant-root .d8-btn.primary{background:var(--blue);border-color:var(--blue);color:white;box-shadow:0 4px 12px #234eb82b}
+#demo7-assistant-root .d8-btn:hover{filter:brightness(.96)}
+#demo7-assistant-root .d8-capsule{height:44px;min-width:156px;display:flex;align-items:center;gap:9px;justify-content:center;border-radius:24px 0 0 24px;border-right:0;padding:0 12px 0 15px;font-size:12px}
+.d8-capsule span{color:var(--sub)}
+.d8-capsule svg{margin-left:auto}
+#demo7-assistant-root .d8-capsule:hover{background:linear-gradient(145deg,#ffffffed,#d6eaffec)}
+#demo7-assistant-root .d8-dialog{overflow:hidden;position:fixed;inset:0;margin:auto;width:min(452px,calc(100% - 28px));max-width:none;height:auto;max-height:calc(100dvh - 22px);padding:0;border-radius:25px;background:linear-gradient(145deg,#f5fafff7,#dce8fcf0);color:var(--ink)}
+.d8-dialog::backdrop{background:#0d214959;backdrop-filter:blur(3px)}
+.d8-bar{min-height:54px;padding:9px 15px;background:#ffffff38;border-bottom:1px solid #ffffffa0}
+.d8-bar-spacer{flex:1}
+#demo7-assistant-root .d8-back{padding:5px 8px;color:#2452a8;background:none;border:0;border-radius:7px;font-weight:660;font-size:12px}
+#demo7-assistant-root .d8-back:hover{background:#ffffffa5}
+.d8-content{padding:19px 22px 23px;min-height:245px;max-height:calc(100dvh - 90px);overflow:auto;overscroll-behavior:contain}
+.d8-content h3{font-size:24px;line-height:1.35;letter-spacing:-.018em;margin:10px 0 8px;font-weight:770;outline:none;color:var(--ink);overflow-wrap:anywhere}
+.d8-content h3:first-child{font-size:18px;margin-top:0;margin-bottom:15px}
+.d8-tag{display:inline-block;padding:5px 9px;color:#26529c;background:#e3eeff;border-radius:8px;font-size:11px;font-weight:730}
+.d8-tag.amber{color:#914325;background:#ffecdb}.d8-tag.teal{color:#236272;background:#dff5f7}.d8-tag.violet{color:#5342a2;background:#eeeaff}
+.d8-lead{margin:0 0 16px;color:var(--sub);font-size:13px}
+.d8-lines{display:grid;gap:6px}
+#demo7-assistant-root .d8-line{display:grid;grid-template-columns:90px minmax(0,1fr) 15px;align-items:center;gap:5px;text-align:left;min-height:49px;padding:9px 10px;background:#ffffffa7;border:1px solid transparent;border-radius:11px;color:var(--ink)}
+#demo7-assistant-root .d8-line:hover{background:#fff;border-color:#c7daf7}
+.d8-line span{color:#1646a1;font-weight:730;font-size:11px}.d8-line strong{font-size:13px;line-height:1.4}
+.d8-line svg{color:#5077a1}
+.d8-fact,.d8-picker{padding:11px 13px;margin:8px 0;background:#ffffffa6;border:1px solid #fff;border-radius:12px;overflow-wrap:anywhere}
+.d8-fact span{font-size:11px;font-weight:650;display:block;color:var(--sub)}
+.d8-fact strong{display:block;font-size:13px;font-weight:690;margin-top:2px}
+.d8-picker legend,.d8-field{color:#264f86;font-size:12px;font-weight:710}
+.d8-picker label{display:block;margin:5px 0}
+.d8-picker input{accent-color:var(--blue)}
+.d8-field{display:block;margin-bottom:6px}
+.d8-content textarea{font:inherit;color:var(--ink);background:#ffffffdc;resize:vertical;width:100%;padding:9px 10px;border:1px solid #c4d6ed;border-radius:11px}
+.d8-sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){#demo7-assistant-root:not(.d8-collapsed){right:14px;bottom:113px;width:min(326px,calc(100vw - 28px))}}
+@media(max-height:620px){#demo7-assistant-root:not(.d8-collapsed){bottom:92px}}
+@media(max-width:400px){.d8-content{padding:16px 14px}.d8-content h3{font-size:21px}#demo7-assistant-root .d8-line{grid-template-columns:74px minmax(0,1fr) 14px}}
+@media(prefers-reduced-motion:no-preference){
+ .d7a-card:not([hidden]){animation:d8-reveal .2s cubic-bezier(.2,.75,.2,1) both}
+ .d8-capsule:not([hidden]){animation:d8-dock .22s cubic-bezier(.2,.75,.2,1) both}
+}
+@keyframes d8-reveal{from{opacity:.4;transform:translateX(13px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes d8-dock{from{opacity:.25;transform:translateX(36px)}to{opacity:1;transform:none}}

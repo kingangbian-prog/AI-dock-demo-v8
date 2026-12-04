@@ -1,0 +1,8 @@
+#demo7-snow-layer{position:fixed;inset:0;width:100%;height:100%;z-index:1060;pointer-events:none!important;display:block;contain:strict}
+#demo7-snow-layer[hidden]{display:none}
+#demo7-snow-toggle{position:fixed;z-index:1061;top:44px;right:18px;display:flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:4px 10px;border:1px solid rgba(239,249,255,.78);border-radius:999px;background:#e6f4ffd9;color:#204b83;font-size:11px;font-weight:670;line-height:1;box-shadow:0 3px 15px #0b315731;backdrop-filter:blur(14px);cursor:pointer}
+#demo7-snow-toggle[aria-pressed="false"]{background:#184674cc;color:#edf7ff}
+#demo7-snow-toggle:hover{box-shadow:0 4px 16px #06264b51}
+#demo7-snow-toggle:focus-visible{outline:2px solid #b3daff;outline-offset:3px}
+#demo7-snow-toggle:disabled{opacity:.65;cursor:default}
+@media(max-width:540px){#demo7-snow-toggle{right:8px;top:37px;min-width:33px;min-height:31px;padding:4px 7px}#demo7-snow-toggle span{display:none}}
